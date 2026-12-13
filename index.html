@@ -328,23 +328,28 @@
   .p4-title b{color:var(--mark);}
   .p4-grid{
     flex:1 1 auto;min-height:0;overflow:hidden;
-    display:grid;gap:10px;margin:1.6vh 0;
-    grid-template-columns:1.4fr 1fr 1fr 1.1fr .8fr 1.2fr;
-    grid-template-rows:1fr 1fr 1fr;
+    display:grid;gap:9px;margin:1.4vh 0;
+    grid-template-columns:repeat(6,1fr);
+    grid-template-rows:repeat(4,1fr);
     grid-template-areas:
-      "aa bb cc dd dd hh"
-      "aa bb cc ff gg hh"
-      "aa ee ee ff gg hh";
+      "s1 s2 s3 s4  s4  s8"
+      "s1 s2 s3 s5  s5  s8"
+      "s6 s7 s9 s10 s10 s12"
+      "s6 s7 s9 s11 s11 s12";
   }
   .p4-grid .ph{grid-area:auto;}
-  .p4-grid .ph.s1{grid-area:aa;}
-  .p4-grid .ph.s2{grid-area:bb;}
-  .p4-grid .ph.s3{grid-area:cc;}
-  .p4-grid .ph.s4{grid-area:dd;}
-  .p4-grid .ph.s5{grid-area:ee;}
-  .p4-grid .ph.s6{grid-area:ff;}
-  .p4-grid .ph.s7{grid-area:gg;}
-  .p4-grid .ph.s8{grid-area:hh;}
+  .p4-grid .ph.s1{grid-area:s1;}
+  .p4-grid .ph.s2{grid-area:s2;}
+  .p4-grid .ph.s3{grid-area:s3;}
+  .p4-grid .ph.s4{grid-area:s4;}
+  .p4-grid .ph.s5{grid-area:s5;}
+  .p4-grid .ph.s6{grid-area:s6;}
+  .p4-grid .ph.s7{grid-area:s7;}
+  .p4-grid .ph.s8{grid-area:s8;}
+  .p4-grid .ph.s9{grid-area:s9;}
+  .p4-grid .ph.s10{grid-area:s10;}
+  .p4-grid .ph.s11{grid-area:s11;}
+  .p4-grid .ph.s12{grid-area:s12;}
   .p4-grid .ph{
     position:relative;overflow:hidden;border-radius:10px;cursor:pointer;min-height:0;
     background:linear-gradient(135deg,#f2f2f2,#e6e6e6);
@@ -796,13 +801,12 @@ const CONFIG = {
   p3Foot: "我始终认为，<b>没有学不会的学生，只有不合格的教师</b>。",
 
   /* ---------- 第 4 页 · 图片集 ----------
-     p4Images: 8 张，严格按参考手稿排列：
-     1=素雪(左通高)  2=星钰(二列上)  3=王者海报(三列上)  4=暗色照片+胶片(四五列上横图)
-     5=三恋(二三列底部大图)  6=摩耶(四列下)  7=蛇红(五列下)  8=清厌(右通高) */
+     p4Images: 12 张（原 8 张教学反馈 + 新 4 张），按 6 列 × 4 行网格排列 */
   p4Head: "部分教学反馈展示",
   p4Images: [
     "album1.jpg?v=2", "album2.jpg?v=2", "album3.jpg?v=2", "album4.jpg?v=2",
-    "album5.jpg?v=2", "album6.jpg?v=2", "album7.jpg?v=2", "album8.jpg?v=2"
+    "album5.jpg?v=2", "album6.jpg?v=2", "album7.jpg?v=2", "album8.jpg?v=2",
+    "album9.jpg?v=1", "album10.jpg?v=1", "album11.jpg?v=1", "album12.jpg?v=1"
   ],
   p4Foot: "所有学生都是天才，<b>包括你</b>。",
 
@@ -836,12 +840,16 @@ const CONFIG = {
   p7Head: "档案 · <b>Feedback</b>",
   p7Sub: "教师与学生档案，点击可查看。",
   links: [
-    { ch: "师", title: "教师 | 弥生 Yayoi", desc: "kdocs.cn/l/ccuhwH05Gxsm", url: "https://www.kdocs.cn/l/ccuhwH05Gxsm" },
+    { ch: "师", title: "教师 | 弥生 Yayoi", desc: "kdocs.cn/l/cenX8Wp3wtsy", url: "https://www.kdocs.cn/l/cenX8Wp3wtsy" },
     { ch: "生", title: "学生 | 星钰",       desc: "kdocs.cn/l/cuxPgnDCbH4h", url: "https://www.kdocs.cn/l/cuxPgnDCbH4h" },
     { ch: "生", title: "学生 | 隐眠",       desc: "kdocs.cn/l/chyWACY2aVdf", url: "https://www.kdocs.cn/l/chyWACY2aVdf" },
     { ch: "生", title: "学生 | No",         desc: "kdocs.cn/l/csOSvlTXlCx0", url: "https://www.kdocs.cn/l/csOSvlTXlCx0" },
     { ch: "生", title: "学生 | 毒虺",       desc: "kdocs.cn/l/cosLpjOXSkAL", url: "https://www.kdocs.cn/l/cosLpjOXSkAL" },
     { ch: "生", title: "学生 | 着迷",       desc: "t.cn/AXSjO71W",           url: "http://t.cn/AXSjO71W" },
+    { ch: "生", title: "学生 | 画堂春",     desc: "kdocs.cn/l/cchaDqH7tmW7", url: "https://www.kdocs.cn/l/cchaDqH7tmW7" },
+    { ch: "生", title: "学生 | 于渡",       desc: "kdocs.cn/l/clMiiVDFaE2N", url: "https://www.kdocs.cn/l/clMiiVDFaE2N" },
+    { ch: "生", title: "学生 | 桓野",       desc: "kdocs.cn/l/cqYZkqQYafN", url: "https://www.kdocs.cn/l/cqYZkqQYafN" },
+    { ch: "生", title: "学生 | 淳一",       desc: "kdocs.cn/l/coNLnMEfjcPa", url: "https://www.kdocs.cn/l/coNLnMEfjcPa" },
     { ch: "生", title: "学生 | 溺骨",       desc: "kdocs.cn/l/cgW4oWHFq2k2", url: "https://www.kdocs.cn/l/cgW4oWHFq2k2" },
     { ch: "生", title: "学生 | 沉笙",       desc: "kdocs.cn/l/cpNw1x2Urtvc", url: "https://www.kdocs.cn/l/cpNw1x2Urtvc" },
     { ch: "生", title: "学生 | 清厌",       desc: "kdocs.cn/l/cbpAmQmfwAYo", url: "https://www.kdocs.cn/l/cbpAmQmfwAYo" }
@@ -974,7 +982,7 @@ const CONFIG = {
   $('p4Head').innerHTML = C.p4Head || '';
   $('p4Foot').innerHTML = C.p4Foot || '';
   var p4Grid = $('p4Grid');
-  (C.p4Images || []).slice(0, 8).forEach(function(src, i){
+  (C.p4Images || []).slice(0, 12).forEach(function(src, i){
     var d = el('div','ph s' + (i + 1),
       '<img src="' + esc(src) + '" alt="" onerror="this.style.display=\'none\'">' +
       '<span class="pnum">' + pad(i + 1) + '</span>');
